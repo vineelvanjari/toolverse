@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://age-calculator.pages.dev/sitemap.xml

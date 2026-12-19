@@ -1,0 +1,53 @@
+name: Validate TOOLVERSE Agent Factory
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "agent-platform/**"
+      - "automation/**"
+      - "infrastructure/**"
+      - ".github/workflows/validate-factory.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "agent-platform/**"
+      - "automation/**"
+      - "infrastructure/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-factory:
+    name: Factory Unit & Integration Tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: agent-platform
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run factory test suite
+        run: npm test
+
+      - name: Validate n8n workflow JSON syntax
+        working-directory: .
+        run: |
+          node -e '
+            const fs = require("fs");
+            const dir = "automation/n8n/workflows";
+            for (const f of fs.readdirSync(dir).filter(x => x.endsWith(".json"))) {
+              const parsed = JSON.parse(fs.readFileSync(dir + "/" + f, "utf8"));
+              if (!parsed.name || !Array.isArray(parsed.nodes)) throw new Error("Invalid workflow: " + f);
+              console.log("Valid workflow:", f);
+            }
+          '

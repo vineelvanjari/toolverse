@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-19T11:28:58.831Z",
+  "date": "2026-12-19",
+  "analyticsDataAvailable": false,
+  "analyticsConnections": {
+    "googleSearchConsole": false,
+    "googleAnalytics4": false,
+    "cloudflareAnalytics": false,
+    "githubIssues": false
+  },
+  "note": "No external analytics credentials configured yet. No visitor/traffic/revenue metrics were fabricated.",
+  "resourceUsage": {
+    "workflowExecutions": 15,
+    "researchRuns": 0,
+    "externalApiRequests": 0,
+    "buildRuns": 0,
+    "buildFailures": 0,
+    "rateLimitFailures": 0,
+    "estimatedCostUsd": 0,
+    "lastUpdatedAt": "2026-12-19T11:28:58.825Z"
+  },
+  "trackedOpportunitiesCount": 0,
+  "rejectedCount": 0,
+  "deployedCount": 0,
+  "siteSummaries": [
+    {
+      "slug": "age-calculator",
+      "qaStatus": "PASS",
+      "deploymentStatus": "PENDING",
+      "liveUrl": null,
+      "suggestions": [
+        "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch).",
+        "Complete first Cloudflare Pages deployment to start collecting real traffic."
+      ]
+    },
+    {
+      "slug": "json-formatter",
+      "qaStatus": "PASS",
+      "deploymentStatus": "PENDING",
+      "liveUrl": null,
+      "suggestions": [
+        "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch).",
+        "Complete first Cloudflare Pages deployment to start collecting real traffic."
+      ]
+    },
+    {
+      "slug": "percentage-calculator",
+      "qaStatus": "PASS",
+      "deploymentStatus": "READY_PENDING_MANUAL_CLOUDFLARE_DEPLOY",
+      "liveUrl": null,
+      "suggestions": [
+        "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch).",
+        "Complete first Cloudflare Pages deployment to start collecting real traffic."
+      ]
+    },
+    {
+      "slug": "qr-generator",
+      "qaStatus": "PASS",
+      "deploymentStatus": "PENDING",
+      "liveUrl": null,
+      "suggestions": [
+        "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch).",
+        "Complete first Cloudflare Pages deployment to start collecting real traffic."
+      ]
+    },
+    {
+      "slug": "word-counter",
+      "qaStatus": "PASS",
+      "deploymentStatus": "PENDING",
+      "liveUrl": null,
+      "suggestions": [
+        "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch).",
+        "Complete first Cloudflare Pages deployment to start collecting real traffic."
+      ]
+    }
+  ],
+  "nextResearchFocus": [
+    "Prioritize local-first developer utilities and MCP-compatible data transformers that can reuse static hosting.",
+    "Before creating a new site, inspect existing sites/ to identify high-value feature additions (e.g., chained discounts for Percentage Calculator, JSON-to-CSV tab for JSON Formatter)."
+  ]
+}

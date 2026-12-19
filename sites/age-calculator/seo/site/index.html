@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Age Calculator — Exact Age in Years, Months, Days &amp; Birthday Countdown | TOOLVERSE</title>
+  <meta name="description" content="Calculate your exact age from date of birth in years, months, weeks, days, and hours. Leap-year safe, timezone-safe, next birthday countdown, birth weekday, and full local privacy.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://age-calculator.pages.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Age Calculator — Exact Age, Countdown &amp; Date Difference">
+  <meta property="og:description" content="Free, private, leap-year-safe age calculator with exact years, months, weeks, days, birth weekday, and birthday countdown.">
+  <meta property="og:url" content="https://age-calculator.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Age Calculator — TOOLVERSE">
+  <meta name="twitter:description" content="Calculate exact age between any two dates locally in your browser.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <!-- GOOGLE_SITE_VERIFICATION: replace content with real token -->
+  <!-- <meta name="google-site-verification" content="REPLACE_WITH_REAL_TOKEN"> -->
+  <!-- BING_SITE_VERIFICATION: replace content with real token -->
+  <!-- <meta name="msvalidate.01" content="REPLACE_WITH_REAL_TOKEN"> -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Organization", "@id": "https://age-calculator.pages.dev/#org", "name": "TOOLVERSE", "url": "https://age-calculator.pages.dev/" },
+      { "@type": "WebSite", "@id": "https://age-calculator.pages.dev/#website", "url": "https://age-calculator.pages.dev/", "name": "TOOLVERSE Age Calculator", "inLanguage": "en", "publisher": { "@id": "https://age-calculator.pages.dev/#org" } },
+      { "@type": "WebPage", "@id": "https://age-calculator.pages.dev/#webpage", "url": "https://age-calculator.pages.dev/", "name": "Age Calculator — Exact Age in Years, Months, Days & Birthday Countdown", "isPartOf": { "@id": "https://age-calculator.pages.dev/#website" }, "inLanguage": "en" },
+      { "@type": "SoftwareApplication", "name": "TOOLVERSE Age Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web, Android, Windows, iOS, macOS, Linux", "url": "https://age-calculator.pages.dev/", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+      { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://age-calculator.pages.dev/" }] }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">AC</span><span class="brand-text"><span class="brand-parent">TOOLVERSE</span><span class="brand-name">Age Calculator</span></span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Calculator</a><a href="#how-it-works">How It Works</a><a href="#faq">FAQ</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Dark</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <span class="hero-badge">Leap-Year Safe · Date-Only UTC Math · Local Privacy</span>
+      <h1>Free Exact Age Calculator</h1>
+      <p class="hero-lead">Calculate your exact age from your date of birth or between any two dates. Get years, months, days, total weeks, approximate hours, birth day of the week, and next birthday countdown without uploading your birth date anywhere.</p>
+    </section>
+
+    <section class="tool-section" aria-label="Interactive Age Calculator">
+      <div class="tool-card">
+        <div class="tool-bar">
+          <span class="tool-bar-title">Interactive Age Calculator Workspace</span>
+          <div class="tool-bar-actions">
+            <button id="fullscreen-toggle" class="tool-link-btn" type="button">Fullscreen</button>
+            <a class="tool-link-btn" href="/app/">Open Standalone App</a>
+          </div>
+        </div>
+        <div id="tool-frame-wrap" class="tool-frame-wrap">
+          <iframe id="tool-frame" class="tool-frame" src="/app/" title="Interactive Age Calculator Application" loading="eager" allow="clipboard-write"></iframe>
+        </div>
+      </div>
+      <p class="tool-note">Your date of birth never leaves your browser. <noscript>Enable JavaScript to use the interactive age calculator above.</noscript></p>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="below-tool" aria-label="Advertisement placeholder">Reserved ad area (disabled)</div>
+
+    <section class="content-section" id="how-it-works">
+      <h2>How Exact Age Is Calculated</h2>
+      <p>Calendar age accounts for varying month lengths (28, 29, 30, and 31 days) and leap years. This calculator uses timezone-safe UTC calendar dates so daylight saving time changes never shift results by a day.</p>
+      <div class="grid-3">
+        <div class="info-card"><h3>Years, Months &amp; Days</h3><p>Full calendar years and months are counted from the birth date using month-end clamping (e.g., Jan 31 + 1 month anchors at Feb 28 in non-leap years).</p></div>
+        <div class="info-card"><h3>Leap-Year Rules</h3><p>A year is a leap year if divisible by 4, except century years unless also divisible by 400 (2000 was a leap year; 1900 was not).</p></div>
+        <div class="info-card"><h3>Weeks, Days &amp; Hours</h3><p>Total days come directly from exact UTC midnight subtraction; weeks equal <code>days ÷ 7</code> and approximate hours equal <code>days × 24</code>.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Is my date of birth uploaded to a server?</summary><p>No. All age calculations happen strictly locally inside your browser or device memory.</p></details>
+        <details class="faq-item"><summary>How are February 29 (leap day) birthdays handled?</summary><p>In non-leap years, this calculator observes a February 29 birthday on February 28 for countdown calculations and displays a clear note.</p></details>
+        <details class="faq-item"><summary>Can I calculate age between two custom dates?</summary><p>Yes. Click the <strong>Calculate Age As Of</strong> field to pick any past or future target date, useful for eligibility cutoffs, HR records, or historical events.</p></details>
+        <details class="faq-item"><summary>Why are hours labeled approximate?</summary><p>Because this calculator asks only for calendar dates rather than exact birth time and time zone, total hours equal total full calendar days multiplied by 24.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>TOOLVERSE · Age Calculator</strong> — Simple, useful, free tools for everyone.</div>
+      <nav class="footer-links"><a href="/">Calculator</a><a href="/app/">Standalone App</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

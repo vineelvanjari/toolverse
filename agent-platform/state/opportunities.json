@@ -1,0 +1,898 @@
+[
+  {
+    "id": "opp-76260470",
+    "slug": "ask-hn-how-to-interview-a-new-software-developer",
+    "name": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+    "category": "Calculator / everyday utility",
+    "problem": "For the first time in two years, I&#x27;m about to interview candidates for a new position at our company. The position is in software development. While I&#x27;ve done this many times before and was pretty good at it, I&#x27;m not sure what to do in the age of AI. Previously, I would give the candidate an assignment t…",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 46 points and 38 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50903238"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Flutter Web + Semantic HTML SEO shell",
+    "hostingRequirements": "Cloudflare Pages (free)",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 46 points and 38 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 71,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.69,
+        "weight": 14,
+        "points": 9.61
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.7,
+        "weight": 8,
+        "points": 5.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.612Z",
+    "updatedAt": "2026-12-19T11:29:32.612Z"
+  },
+  {
+    "id": "opp-ada68d96",
+    "slug": "free-proxy-list-free-proxy-list-verified-around-",
+    "name": "free-proxy-list — Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and up…",
+    "category": "AI-agent / MCP tool",
+    "problem": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Public GitHub repo with 117 stars and 1 open issues."
+    ],
+    "sources": [
+      {
+        "label": "GitHub Public Search",
+        "url": "https://github.com/hproxy-com/free-proxy-list"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Node.js / TypeScript MCP + REST API",
+    "hostingRequirements": "Free tier / local stdio",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Public GitHub repo with 117 stars and 1 open issues."
+      ],
+      "researchObservations": [
+        "Discovered via GitHub Public Search on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 71,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.53,
+        "weight": 14,
+        "points": 7.36
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.95,
+        "weight": 8,
+        "points": 7.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.615Z",
+    "updatedAt": "2026-12-19T11:29:32.615Z"
+  },
+  {
+    "id": "opp-2d8b04ad",
+    "slug": "show-hn-bare-metal-ring-0-rust-llm-engine-on-nvi",
+    "name": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+    "category": "AI-agent / MCP tool",
+    "problem": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw. So you can, let&#x27;s say, boot in Proxmox as a guest via PVH ELF in ~50…",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 2 points and 0 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Node.js / TypeScript MCP + REST API",
+    "hostingRequirements": "Free tier / local stdio",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 2 points and 0 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.95,
+        "weight": 8,
+        "points": 7.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.620Z",
+    "updatedAt": "2026-12-19T11:29:32.620Z"
+  },
+  {
+    "id": "opp-657c3a8c",
+    "slug": "ask-hn-do-frontier-labs-make-their-ai-more-stupi",
+    "name": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
+    "category": "AI-agent / MCP tool",
+    "problem": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5. From my perspective it was really on po…",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 2 points and 3 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50958895"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Node.js / TypeScript MCP + REST API",
+    "hostingRequirements": "Free tier / local stdio",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 2 points and 3 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.95,
+        "weight": 8,
+        "points": 7.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.624Z",
+    "updatedAt": "2026-12-19T11:29:32.624Z"
+  },
+  {
+    "id": "opp-ee8710a2",
+    "slug": "show-hn-distribution-factory-manage-ad-campaigns",
+    "name": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+    "category": "AI-agent / MCP tool",
+    "problem": "Hi HN, I&#x27;m Saad the CEO and founder of TelosPlatforms and AI infrastructure company. We built Distribution Factory at Telos because we REALLY didn&#x27;t like doing marketing. Its an agentic CMO who will handle all your performance marketing, AEO and competitor research Key features - Connect ad accounts via MCP -…",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 1 points and 0 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://telosplatforms.com/products/distribution-factory"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Node.js / TypeScript MCP + REST API",
+    "hostingRequirements": "Free tier / local stdio",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 1 points and 0 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.95,
+        "weight": 8,
+        "points": 7.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.628Z",
+    "updatedAt": "2026-12-19T11:29:32.628Z"
+  },
+  {
+    "id": "opp-d0b63618",
+    "slug": "show-hn-tantool-83-free-online-tools-no-sign-up",
+    "name": "Show HN: Tantool – 83 free online tools, no sign-up",
+    "category": "Developer / data utility",
+    "problem": "Tantool is a free collection of 83 online tools: PDF tools (merge, compress, convert), image tools (compress, resize, convert), calculators (age, BMI, percentage), text and developer tools (word counter, JSON formatter, password generator, QR code generator). Everything runs in the browser, no sign-up, no installs.",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 1 points and 0 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://www.tantool.online/"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Flutter Web + Semantic HTML SEO shell",
+    "hostingRequirements": "Cloudflare Pages (free)",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 1 points and 0 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.85,
+        "weight": 8,
+        "points": 6.8
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.632Z",
+    "updatedAt": "2026-12-19T11:29:32.632Z"
+  },
+  {
+    "id": "opp-7a83fe9b",
+    "slug": "show-hn-utilitymeter-2-revived-my-9y-old-local-f",
+    "name": "Show HN: UtilityMeter 2 – Revived my 9y-old local-first Android app",
+    "category": "Developer / data utility",
+    "problem": "UtilityMeter 2 is a local-first Android app for tracking different utilities, like electricity, water, gas, etc. It also allows user to calculate potential bills, and see a charts with consumption over time and forecasts usage. It doesn&#x27;t require internet to work, no need in account or login. You just install the …",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 1 points and 0 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://play.google.com/store/apps/details?id=info.oleksandr.utilitymeter&hl=en"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Flutter Web + Semantic HTML SEO shell",
+    "hostingRequirements": "Cloudflare Pages (free)",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 1 points and 0 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.85,
+        "weight": 8,
+        "points": 6.8
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.635Z",
+    "updatedAt": "2026-12-19T11:29:32.635Z"
+  },
+  {
+    "id": "opp-ba68d927",
+    "slug": "ask-hn-apple-ignored-our-developer-enrollment-fo",
+    "name": "Ask HN: Apple ignored our developer enrollment for 47 days. Google took a day",
+    "category": "AI-agent / MCP tool",
+    "problem": "We&#x27;re a two-founder company. On October 23 we enrolled in the Apple Developer Program as an organization. The same day Apple emailed that it couldn&#x27;t verify my identity and asked for a list of documents: ID, employment verification, company registry certificates, bank reference letter, utility bill. I uploade…",
+    "targetAudience": "Developers, students, and everyday web users",
+    "demandEvidence": [
+      "Published on Hacker News with 1 points and 2 comments."
+    ],
+    "sources": [
+      {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50821249"
+      }
+    ],
+    "competitors": [
+      "Verify existing free web tools and open-source CLI utilities during PRD review."
+    ],
+    "proposedFeatures": [
+      "Local-first core utility workflow (zero backend upload)",
+      "Responsive light/dark interface + keyboard shortcuts",
+      "Copy/export output with input validation",
+      "SEO landing page with guide, examples, and FAQ"
+    ],
+    "usp": "Free, zero-registration, privacy-first local execution with TOOLVERSE quality standards.",
+    "humanWebConcept": "Hybrid semantic HTML5 SEO landing page embedding an interactive tool workspace.",
+    "agentIntegration": "Expose core transformation as a pure module + optional JSON-schema MCP tool.",
+    "suggestedTech": "Node.js / TypeScript MCP + REST API",
+    "hostingRequirements": "Free tier / local stdio",
+    "seoOpportunities": [
+      "Verify target keywords and intent using Search Console / Keyword Planner (no search volumes fabricated)."
+    ],
+    "monetization": "Free core tool; optional non-intrusive display ads after traffic and policy review.",
+    "complexity": "Medium",
+    "risks": [
+      "Unverified search volume and competition depth."
+    ],
+    "factStatus": {
+      "verifiedFacts": [
+        "Published on Hacker News with 1 points and 2 comments."
+      ],
+      "researchObservations": [
+        "Discovered via Hacker News on 2026-12-19."
+      ],
+      "estimates": [
+        "Complexity and hosting fit are rubric estimates, not measured engineering hours."
+      ],
+      "hypotheses": [
+        "Users will prefer a zero-login, local-first TOOLVERSE implementation."
+      ]
+    },
+    "score": 68,
+    "scoreBreakdown": {
+      "problemSeverity": {
+        "rating": 0.68,
+        "weight": 14,
+        "points": 9.52
+      },
+      "demandEvidence": {
+        "rating": 0.35,
+        "weight": 14,
+        "points": 4.9
+      },
+      "competitionGap": {
+        "rating": 0.6,
+        "weight": 10,
+        "points": 6
+      },
+      "differentiation": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "lowComplexity": {
+        "rating": 0.72,
+        "weight": 10,
+        "points": 7.2
+      },
+      "freeHostingFit": {
+        "rating": 0.95,
+        "weight": 10,
+        "points": 9.5
+      },
+      "lowMaintenance": {
+        "rating": 0.8,
+        "weight": 8,
+        "points": 6.4
+      },
+      "seoPotential": {
+        "rating": 0.7,
+        "weight": 10,
+        "points": 7
+      },
+      "agentCompatibility": {
+        "rating": 0.95,
+        "weight": 8,
+        "points": 7.6
+      },
+      "monetization": {
+        "rating": 0.55,
+        "weight": 6,
+        "points": 3.3
+      }
+    },
+    "recommendation": "Promising — review evidence and approve planning if strategic",
+    "status": "Evaluated",
+    "discoveredAt": "2026-12-19",
+    "injectionFlagged": false,
+    "createdAt": "2026-12-19T11:29:32.639Z",
+    "updatedAt": "2026-12-19T11:29:32.639Z"
+  }
+]

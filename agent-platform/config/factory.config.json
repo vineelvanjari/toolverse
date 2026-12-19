@@ -1,0 +1,84 @@
+{
+  "version": "1.0.0",
+  "brand": "TOOLVERSE",
+  "budget": {
+    "monthlyLimitUsd": 0,
+    "hardStopEnabled": true,
+    "requireApprovalForPaidServices": true
+  },
+  "approvals": {
+    "requireHumanApprovalForPlanning": true,
+    "requireHumanApprovalForDevelopment": true,
+    "requireHumanApprovalForDeployment": true,
+    "allowUnattendedDeployment": false
+  },
+  "research": {
+    "maxItemsPerSource": 15,
+    "requestTimeoutMs": 12000,
+    "minShortlistScore": 55,
+    "maxShortlistSize": 8,
+    "sources": {
+      "hackerNews": {
+        "enabled": true,
+        "type": "public-api",
+        "endpoint": "https://hn.algolia.com/api/v1/search_by_date",
+        "queries": ["Ask HN tool", "free calculator", "developer utility", "MCP server", "JSON CSV converter"]
+      },
+      "githubIssues": {
+        "enabled": true,
+        "type": "public-api",
+        "endpoint": "https://api.github.com/search/repositories",
+        "queries": ["topic:mcp-server", "topic:cli-tool utility", "free web utility tool"]
+      },
+      "redditPublicRss": {
+        "enabled": true,
+        "type": "public-rss",
+        "feeds": [
+          "https://www.reddit.com/r/webdev/search.rss?q=tool+OR+utility&restrict_sr=1&sort=new",
+          "https://www.reddit.com/r/SideProject/search.rss?q=free+tool&restrict_sr=1&sort=new"
+        ]
+      },
+      "googleSearch": {
+        "enabled": false,
+        "type": "requires-api-key",
+        "note": "Not configured. Add GOOGLE_CSE_API_KEY and GOOGLE_CSE_CX in .env to enable legitimate search API access."
+      },
+      "bingSearch": {
+        "enabled": false,
+        "type": "requires-api-key",
+        "note": "Not configured. Add BING_SEARCH_API_KEY in .env to enable legitimate search API access."
+      },
+      "productHunt": {
+        "enabled": false,
+        "type": "requires-api-key",
+        "note": "Not configured. Add PRODUCTHUNT_TOKEN in .env if desired."
+      }
+    }
+  },
+  "scoringWeights": {
+    "problemSeverity": 14,
+    "demandEvidence": 14,
+    "competitionGap": 10,
+    "differentiation": 10,
+    "lowComplexity": 10,
+    "freeHostingFit": 10,
+    "lowMaintenance": 8,
+    "seoPotential": 10,
+    "agentCompatibility": 8,
+    "monetization": 6
+  },
+  "builder": {
+    "defaultAdapter": "manual",
+    "availableAdapters": {
+      "manual": { "enabled": true, "targets": ["antigravity", "codex", "human"] },
+      "cli": { "enabled": false, "note": "Opt-in only. Set BUILDER_CLI_COMMAND in .env to an allowlisted local CLI." },
+      "antigravity": { "enabled": false, "note": "No public unattended Antigravity CLI/API detected on PATH; use manual handoff package." },
+      "codex": { "enabled": false, "note": "No Codex CLI detected on PATH; use manual handoff package." }
+    }
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 4310,
+    "rateLimitPerMinute": 120
+  }
+}

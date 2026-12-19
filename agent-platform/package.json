@@ -1,0 +1,21 @@
+{
+  "name": "toolverse-agent-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-budget autonomous AI application factory for the TOOLVERSE monorepo.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "discover": "node discoverer/discoverer.mjs",
+    "plan": "node product-planner/planner.mjs",
+    "build-task": "node builder/builder.mjs",
+    "qa": "node quality-guardian/guardian.mjs",
+    "launch": "node launcher/launcher.mjs",
+    "optimize": "node optimizer/optimizer.mjs",
+    "dashboard": "node api/server.mjs",
+    "mcp": "node mcp/mcp-server.mjs",
+    "test": "node --test test/factory.test.mjs"
+  }
+}

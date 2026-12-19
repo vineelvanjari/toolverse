@@ -1,0 +1,78 @@
+name: Validate TOOLVERSE Projects
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  FLUTTER_VERSION: "3.50.3"
+
+jobs:
+  validate-site:
+    name: Validate (${{ matrix.site }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        site:
+          - percentage-calculator
+          - age-calculator
+          - word-counter
+          - json-formatter
+          - qr-generator
+
+    defaults:
+      run:
+        working-directory: sites/${{ matrix.site }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter ${{ env.FLUTTER_VERSION }}
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Verify project directory exists
+        run: test -f pubspec.yaml
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Check formatting
+        run: dart format --output=none --set-exit-if-changed lib test
+
+      - name: Analyze Dart code
+        run: flutter analyze
+
+      - name: Run unit tests
+        run: flutter test
+
+      - name: Build hybrid web output
+        run: bash scripts/build_web.sh
+
+      - name: Verify deployable output
+        run: |
+          test -f build/site/index.html
+          test -f build/site/404.html
+          test -f build/site/robots.txt
+          test -f build/site/sitemap.xml
+          test -f build/site/app/index.html
+          test -f build/site/app/flutter_bootstrap.js
+          echo "Site '${{ matrix.site }}' passed all validation checks."
+
+      - name: Upload built site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.site }}
+          path: sites/${{ matrix.site }}/build/site
+          retention-days: 7

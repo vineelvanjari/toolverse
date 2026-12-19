@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Counter — Free Online Word, Character, Sentence &amp; Reading Time Tool | TOOLVERSE</title>
+  <meta name="description" content="Count words, characters, characters without spaces, sentences, paragraphs, lines, reading time, and speaking time live. Includes uppercase, lowercase, title case, trim spaces, deduplicate lines, and TXT download.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://word-counter.pages.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Word Counter — Live Text Analysis &amp; Case Converter">
+  <meta property="og:description" content="Free Unicode-aware word counter with live reading/speaking time, text cleanup tools, and local TXT export.">
+  <meta property="og:url" content="https://word-counter.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Word Counter — TOOLVERSE">
+  <meta name="twitter:description" content="Count words, characters, sentences, and paragraphs privately in your browser.">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <!-- GOOGLE_SITE_VERIFICATION: replace content with real token -->
+  <!-- <meta name="google-site-verification" content="REPLACE_WITH_REAL_TOKEN"> -->
+  <!-- BING_SITE_VERIFICATION: replace content with real token -->
+  <!-- <meta name="msvalidate.01" content="REPLACE_WITH_REAL_TOKEN"> -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Organization", "@id": "https://word-counter.pages.dev/#org", "name": "TOOLVERSE", "url": "https://word-counter.pages.dev/" },
+      { "@type": "WebSite", "@id": "https://word-counter.pages.dev/#website", "url": "https://word-counter.pages.dev/", "name": "TOOLVERSE Word Counter", "inLanguage": "en", "publisher": { "@id": "https://word-counter.pages.dev/#org" } },
+      { "@type": "WebPage", "@id": "https://word-counter.pages.dev/#webpage", "url": "https://word-counter.pages.dev/", "name": "Word Counter — Free Online Word, Character, Sentence & Reading Time Tool", "isPartOf": { "@id": "https://word-counter.pages.dev/#website" }, "inLanguage": "en" },
+      { "@type": "SoftwareApplication", "name": "TOOLVERSE Word Counter", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web, Android, Windows, iOS, macOS, Linux", "url": "https://word-counter.pages.dev/", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+      { "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://word-counter.pages.dev/" }] }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">Wc</span><span class="brand-text"><span class="brand-parent">TOOLVERSE</span><span class="brand-name">Word Counter</span></span></a>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Word Counter</a><a href="#rules">Counting Rules</a><a href="#faq">FAQ</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button">Dark</button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero">
+      <span class="hero-badge">Unicode-Aware · Live Analysis · Local TXT Export</span>
+      <h1>Free Online Word Counter</h1>
+      <p class="hero-lead">Analyze essays, articles, social posts, and scripts in real time. Count words, characters, sentences, paragraphs, and lines, estimate reading and speaking times, convert case, remove extra spaces or duplicate lines, and download as TXT — all locally in your browser.</p>
+    </section>
+
+    <section class="tool-section" aria-label="Interactive Word Counter">
+      <div class="tool-card">
+        <div class="tool-bar">
+          <span class="tool-bar-title">Interactive Word Counter Workspace</span>
+          <div class="tool-bar-actions">
+            <button id="fullscreen-toggle" class="tool-link-btn" type="button">Fullscreen</button>
+            <a class="tool-link-btn" href="/app/">Open Standalone App</a>
+          </div>
+        </div>
+        <div id="tool-frame-wrap" class="tool-frame-wrap">
+          <iframe id="tool-frame" class="tool-frame" src="/app/" title="Interactive Word Counter Application" loading="eager" allow="clipboard-write"></iframe>
+        </div>
+      </div>
+      <p class="tool-note">Your text is processed purely in local memory and is never uploaded to a server. <noscript>Enable JavaScript to use the interactive word counter above.</noscript></p>
+    </section>
+
+    <div class="ad-slot" data-ad-slot="below-tool" aria-label="Advertisement placeholder">Reserved ad area (disabled)</div>
+
+    <section class="content-section" id="rules">
+      <h2>How Words, Characters &amp; Times Are Counted</h2>
+      <div class="grid-3">
+        <div class="info-card"><h3>Words (Unicode-Aware)</h3><p>Contiguous sequences of Unicode letters and numbers across any script (Latin, Devanagari, accented characters, etc.), preserving internal apostrophes and hyphens like <code>don't</code> and <code>well-known</code> as single words.</p></div>
+        <div class="info-card"><h3>Characters &amp; Emojis</h3><p>Characters are counted by Unicode scalar value (runes) rather than raw UTF-16 code units, so common emojis like 😀 count as 1 character instead of 2.</p></div>
+        <div class="info-card"><h3>Sentences &amp; Paragraphs</h3><p>Sentences end on <code>.</code>, <code>!</code>, <code>?</code>, <code>।</code>, or <code>…</code> and must contain at least one word. Paragraphs split on one or more blank lines.</p></div>
+        <div class="info-card"><h3>Reading &amp; Speaking Time</h3><p>Reading time uses 200 words per minute (average silent reading). Speaking time uses 130 words per minute (clear presentation pace).</p></div>
+        <div class="info-card"><h3>Average Word Length</h3><p>Sum of Unicode characters inside matched words divided by the total word count, rounded to two decimal places for readability.</p></div>
+        <div class="info-card"><h3>Text Cleanup Tools</h3><p>Instantly convert to UPPERCASE, lowercase, or Title Case, collapse repeated spaces per line, or remove duplicate lines while keeping first-seen order.</p></div>
+      </div>
+    </section>
+
+    <section class="content-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Is my writing saved or sent anywhere?</summary><p>No. Everything stays in your browser memory until you close or clear the tab.</p></details>
+        <details class="faq-item"><summary>Does it work with non-English languages and emojis?</summary><p>Yes. Word and character detection use Unicode properties and scalar values, so accented text, Devanagari, and emojis are counted accurately.</p></details>
+        <details class="faq-item"><summary>How do I save my edited text?</summary><p>Click <strong>Download TXT</strong> to save your text directly from the browser as <code>word-counter-text.txt</code>, or click <strong>Copy Text</strong> / <strong>Copy Stats</strong>.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>TOOLVERSE · Word Counter</strong> — Simple, useful, free tools for everyone.</div>
+      <nav class="footer-links"><a href="/">Word Counter</a><a href="/app/">Standalone App</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

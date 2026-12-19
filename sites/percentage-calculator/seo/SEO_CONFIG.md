@@ -1,0 +1,23 @@
+# SEO Configuration — Percentage Calculator
+
+- **Production URL (illustrative until deployed):** `https://percentage-calculator.pages.dev/`
+- **Primary keyword:** percentage calculator
+- **Secondary keywords:**
+  - discount calculator
+  - GST calculator
+  - percentage increase calculator
+  - percentage decrease calculator
+  - percentage change calculator
+  - percentage difference calculator
+  - marks percentage calculator
+  - profit and loss percentage calculator
+- **Long-tail keyword ideas:**
+  - how to calculate price excluding GST from total
+  - calculate original value from percentage
+  - what percentage is X of Y calculator
+  - final price after discount calculator free
+- **Search intent:** Informational + transactional utility (user wants an instant answer plus the formula/verification).
+- **Title tag:** `Percentage Calculator — Free Online % Discount, GST, Profit & Marks Tool | TOOLVERSE`
+- **Meta description:** `Calculate percentages instantly with 15 free calculators: X% of Y, percentage change, difference, discount, GST inclusive/exclusive, marks, profit and loss. Formula explanations, examples, and full privacy.`
+- **Structured data:** `Organization`, `WebSite`, `WebPage`, `SoftwareApplication` (free offer, no fake ratings), `BreadcrumbList`.
+- **Search volume note:** No unverified search volumes are claimed here. Verify volumes in Google Keyword Planner or Search Console after launch.

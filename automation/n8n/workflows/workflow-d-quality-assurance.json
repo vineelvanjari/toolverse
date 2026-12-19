@@ -1,0 +1,17 @@
+{
+  "name": "TOOLVERSE Workflow D — Quality Assurance",
+  "nodes": [
+    { "parameters": { "httpMethod": "POST", "path": "toolverse-qa", "options": {} }, "id": "hook-d", "name": "Branch Updated / Manual Trigger", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [220, 300] },
+    { "parameters": { "method": "POST", "url": "={{ ($env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310') + '/api/actions/qa/' + $json.body.slug }}", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-qa", "name": "Run Quality Guardian", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [480, 300] },
+    { "parameters": { "conditions": { "boolean": [{ "value1": "={{ $json.deploymentAllowed }}", "value2": true }] } }, "id": "if-qa-pass", "name": "QA Passed?", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [740, 300] },
+    { "parameters": {}, "id": "ready-deploy", "name": "Await Deployment Approval", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [980, 220] },
+    { "parameters": {}, "id": "block-deploy", "name": "Block Release & Notify", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [980, 380] }
+  ],
+  "connections": {
+    "Branch Updated / Manual Trigger": { "main": [[{ "node": "Run Quality Guardian", "type": "main", "index": 0 }]] },
+    "Run Quality Guardian": { "main": [[{ "node": "QA Passed?", "type": "main", "index": 0 }]] },
+    "QA Passed?": { "main": [[{ "node": "Await Deployment Approval", "type": "main", "index": 0 }], [{ "node": "Block Release & Notify", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

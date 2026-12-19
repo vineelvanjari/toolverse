@@ -1,0 +1,18 @@
+{
+  "name": "TOOLVERSE Workflow A — Opportunity Discovery",
+  "nodes": [
+    { "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 8 * * *" }] } }, "id": "schedule-a", "name": "Daily Schedule (08:00)", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2, "position": [220, 260] },
+    { "parameters": {}, "id": "manual-a", "name": "Manual Trigger", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [220, 420] },
+    { "parameters": { "method": "POST", "url": "={{ $env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310' }}/api/actions/discover", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-discover", "name": "Run TOOLVERSE Discoverer", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [480, 340] },
+    { "parameters": { "conditions": { "number": [{ "value1": "={{ $json.shortlistCount }}", "operation": "larger", "value2": 0 }] } }, "id": "if-shortlist", "name": "Has Shortlisted Ideas?", "type": "n8n-nodes-base.if", "typeVersion": 2, "position": [740, 340] },
+    { "parameters": { "command": "git status --short reports/opportunities/" }, "id": "note-commit", "name": "Review Reports for GitHub Commit", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [980, 260] }
+  ],
+  "connections": {
+    "Daily Schedule (08:00)": { "main": [[{ "node": "Run TOOLVERSE Discoverer", "type": "main", "index": 0 }]] },
+    "Manual Trigger": { "main": [[{ "node": "Run TOOLVERSE Discoverer", "type": "main", "index": 0 }]] },
+    "Run TOOLVERSE Discoverer": { "main": [[{ "node": "Has Shortlisted Ideas?", "type": "main", "index": 0 }]] },
+    "Has Shortlisted Ideas?": { "main": [[{ "node": "Review Reports for GitHub Commit", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

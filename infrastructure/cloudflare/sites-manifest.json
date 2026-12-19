@@ -1,0 +1,57 @@
+{
+  "provider": "cloudflare-pages",
+  "productionBranch": "main",
+  "flutterVersion": "3.50.3",
+  "sites": [
+    {
+      "slug": "percentage-calculator",
+      "projectName": "percentage-calculator",
+      "rootDirectory": "sites/percentage-calculator",
+      "buildCommand": "bash scripts/build_web.sh",
+      "buildOutputDirectory": "build/site",
+      "watchPaths": ["sites/percentage-calculator/**"],
+      "expectedUrl": "https://percentage-calculator.pages.dev",
+      "status": "pending-deployment"
+    },
+    {
+      "slug": "age-calculator",
+      "projectName": "age-calculator",
+      "rootDirectory": "sites/age-calculator",
+      "buildCommand": "bash scripts/build_web.sh",
+      "buildOutputDirectory": "build/site",
+      "watchPaths": ["sites/age-calculator/**"],
+      "expectedUrl": "https://age-calculator.pages.dev",
+      "status": "pending-deployment"
+    },
+    {
+      "slug": "word-counter",
+      "projectName": "word-counter",
+      "rootDirectory": "sites/word-counter",
+      "buildCommand": "bash scripts/build_web.sh",
+      "buildOutputDirectory": "build/site",
+      "watchPaths": ["sites/word-counter/**"],
+      "expectedUrl": "https://word-counter.pages.dev",
+      "status": "pending-deployment"
+    },
+    {
+      "slug": "json-formatter",
+      "projectName": "json-formatter",
+      "rootDirectory": "sites/json-formatter",
+      "buildCommand": "bash scripts/build_web.sh",
+      "buildOutputDirectory": "build/site",
+      "watchPaths": ["sites/json-formatter/**"],
+      "expectedUrl": "https://json-formatter.pages.dev",
+      "status": "pending-deployment"
+    },
+    {
+      "slug": "qr-generator",
+      "projectName": "qr-generator",
+      "rootDirectory": "sites/qr-generator",
+      "buildCommand": "bash scripts/build_web.sh",
+      "buildOutputDirectory": "build/site",
+      "watchPaths": ["sites/qr-generator/**"],
+      "expectedUrl": "https://qr-generator.pages.dev",
+      "status": "pending-deployment"
+    }
+  ]
+}

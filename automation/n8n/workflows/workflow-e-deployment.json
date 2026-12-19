@@ -1,0 +1,12 @@
+{
+  "name": "TOOLVERSE Workflow E — Deployment Gate",
+  "nodes": [
+    { "parameters": { "httpMethod": "POST", "path": "toolverse-deploy", "options": {} }, "id": "hook-e", "name": "Deployment Authorized Webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [220, 300] },
+    { "parameters": { "method": "POST", "url": "={{ ($env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310') + '/api/actions/deploy-check/' + $json.body.slug }}", "sendBody": true, "bodyParameters": { "parameters": [{ "name": "approvedByHuman", "value": "={{ Boolean($json.body.approvedByHuman) }}" }] }, "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-deploy", "name": "Verify Approval & Record Plan", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [490, 300] }
+  ],
+  "connections": {
+    "Deployment Authorized Webhook": { "main": [[{ "node": "Verify Approval & Record Plan", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOOLVERSE Control Center — Autonomous AI Application Factory</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="mark">TV</span>
+        <div>
+          <div class="eyebrow">Autonomous AI Application Factory</div>
+          <strong>TOOLVERSE Control Center</strong>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="pause-btn" class="btn secondary" type="button">Pause Schedules</button>
+        <button id="discover-btn" class="btn primary" type="button">Run Research</button>
+        <button id="optimize-btn" class="btn secondary" type="button">Run Optimizer</button>
+        <button id="refresh-btn" class="btn secondary" type="button">Refresh</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="toast" class="toast" hidden></div>
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Sites, QA &amp; Deployment Status</h2>
+        <span class="muted">Zero-budget mode · Human approval required for deployment</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Website</th>
+              <th>Build</th>
+              <th>Quality Guardian</th>
+              <th>Deployment</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="sites-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Discovered Opportunities &amp; Approvals</h2>
+        <span class="muted" id="opp-summary"></span>
+      </div>
+      <div id="opps-container"></div>
+    </section>
+
+    <section class="grid-2">
+      <div class="panel">
+        <div class="panel-head"><h2>Adapters &amp; Resource Usage</h2></div>
+        <div id="adapters-usage"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h2>Reports Browser</h2></div>
+        <div id="reports-list"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Recent Audit Log</h2></div>
+      <div id="audit-log" class="log-box"></div>
+    </section>
+  </main>
+
+  <dialog id="report-dialog">
+    <div class="dialog-head">
+      <strong id="report-title">Report</strong>
+      <button id="close-dialog" class="btn secondary" type="button">Close</button>
+    </div>
+    <pre id="report-content"></pre>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "budgetMode": "zero-budget-first",
+  "monthlyHardStopUsd": 0,
+  "pauseOnPaidServiceDetection": true,
+  "maxWorkflowRunsPerDay": 24,
+  "maxResearchRetries": 2,
+  "maxBuildRetries": 2,
+  "allowedFreeHosting": ["cloudflare-pages", "github-pages"],
+  "forbiddenAutomaticActions": [
+    "purchase-domain",
+    "subscribe-paid-plan",
+    "purchase-ai-tokens",
+    "deploy-without-human-approval",
+    "push-directly-to-main-without-checks"
+  ]
+}

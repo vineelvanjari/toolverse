@@ -1,0 +1,12 @@
+{
+  "name": "TOOLVERSE Workflow F — Performance Monitoring",
+  "nodes": [
+    { "parameters": { "rule": { "interval": [{ "field": "cronExpression", "expression": "0 9 * * 1" }] } }, "id": "schedule-f", "name": "Weekly Schedule (Mon 09:00)", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2, "position": [220, 300] },
+    { "parameters": { "method": "POST", "url": "={{ ($env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310') + '/api/actions/optimize' }}", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-opt", "name": "Run TOOLVERSE Optimizer", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [480, 300] }
+  ],
+  "connections": {
+    "Weekly Schedule (Mon 09:00)": { "main": [[{ "node": "Run TOOLVERSE Optimizer", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

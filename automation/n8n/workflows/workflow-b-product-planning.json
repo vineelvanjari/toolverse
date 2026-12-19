@@ -1,0 +1,14 @@
+{
+  "name": "TOOLVERSE Workflow B — Product Planning",
+  "nodes": [
+    { "parameters": { "httpMethod": "POST", "path": "toolverse-plan", "options": {} }, "id": "hook-b", "name": "Planning Approved Webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [220, 300] },
+    { "parameters": { "method": "POST", "url": "={{ ($env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310') + '/api/actions/plan/' + $json.body.idOrSlug }}", "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-plan", "name": "Generate PRD Specification", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [480, 300] },
+    { "parameters": {}, "id": "await-dev-approval", "name": "Await Human Development Approval", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [740, 300] }
+  ],
+  "connections": {
+    "Planning Approved Webhook": { "main": [[{ "node": "Generate PRD Specification", "type": "main", "index": 0 }]] },
+    "Generate PRD Specification": { "main": [[{ "node": "Await Human Development Approval", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}

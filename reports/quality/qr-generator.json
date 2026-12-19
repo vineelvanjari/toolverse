@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-19T11:28:58.811Z",
+  "slug": "qr-generator",
+  "status": "PASS",
+  "deploymentAllowed": true,
+  "checks": [
+    {
+      "name": "Security: Secret scan",
+      "status": "PASS",
+      "detail": "No hardcoded secrets detected"
+    },
+    {
+      "name": "Build: Required files",
+      "status": "PASS",
+      "detail": "16/16 present"
+    },
+    {
+      "name": "Deployment: File size limit",
+      "status": "PASS",
+      "detail": "Largest file app\\canvaskit\\canvaskit.wasm (6.98 MB)"
+    },
+    {
+      "name": "SEO & Accessibility audit",
+      "status": "PASS",
+      "detail": "6 pages checked, valid JSON-LD & links"
+    },
+    {
+      "name": "Flutter analyze & tests",
+      "status": "SKIP",
+      "detail": "Run with --run-flutter to re-execute Flutter suite"
+    }
+  ],
+  "criticalFailures": [],
+  "warnings": [
+    "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch)."
+  ]
+}

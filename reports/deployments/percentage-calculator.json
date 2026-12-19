@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-19T11:28:58.823Z",
+  "slug": "percentage-calculator",
+  "readyForDeployment": true,
+  "deploymentStatus": "READY_PENDING_MANUAL_CLOUDFLARE_DEPLOY",
+  "liveUrl": null,
+  "expectedUrl": "https://percentage-calculator.pages.dev",
+  "cloudflareConfig": {
+    "slug": "percentage-calculator",
+    "projectName": "percentage-calculator",
+    "rootDirectory": "sites/percentage-calculator",
+    "buildCommand": "bash scripts/build_web.sh",
+    "buildOutputDirectory": "build/site",
+    "watchPaths": [
+      "sites/percentage-calculator/**"
+    ],
+    "expectedUrl": "https://percentage-calculator.pages.dev",
+    "status": "pending-deployment"
+  },
+  "cloudflareCredentialsConfigured": false,
+  "blockers": [],
+  "nextStep": "Connect the GitHub repository in Cloudflare Dashboard using the config above (zero cost)."
+}

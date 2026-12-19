@@ -1,0 +1,14 @@
+{
+  "name": "TOOLVERSE Workflow C — Application Development",
+  "nodes": [
+    { "parameters": { "httpMethod": "POST", "path": "toolverse-build", "options": {} }, "id": "hook-c", "name": "Development Approved Webhook", "type": "n8n-nodes-base.webhook", "typeVersion": 2, "position": [220, 300] },
+    { "parameters": { "method": "POST", "url": "={{ ($env.TOOLVERSE_API_URL || 'http://127.0.0.1:4310') + '/api/actions/build-task/' + $json.body.slug }}", "sendBody": true, "bodyParameters": { "parameters": [{ "name": "targetAgent", "value": "={{ $json.body.targetAgent || 'antigravity' }}" }] }, "sendHeaders": true, "headerParameters": { "parameters": [{ "name": "X-Toolverse-Token", "value": "={{ $env.TOOLVERSE_CONTROL_TOKEN || '' }}" }] } }, "id": "http-build", "name": "Create Builder Task Package", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [490, 300] },
+    { "parameters": {}, "id": "handoff", "name": "Manual Antigravity/Codex Handoff", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [760, 300] }
+  ],
+  "connections": {
+    "Development Approved Webhook": { "main": [[{ "node": "Create Builder Task Package", "type": "main", "index": 0 }]] },
+    "Create Builder Task Package": { "main": [[{ "node": "Manual Antigravity/Codex Handoff", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" }
+}
