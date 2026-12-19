@@ -1,4 +1,4 @@
-# Deployment — Percentage Calculator
+﻿# Deployment — Percentage Calculator
 
 - **Cloudflare Project Name (suggested):** `percentage-calculator`
 - **GitHub Repository:** `<your-username>/toolverse`
@@ -8,7 +8,7 @@
 - **Build Output Directory:** `build/site`
 - **Environment Variable:** `FLUTTER_VERSION=3.50.3`
 - **Build-Watch Paths:** `sites/percentage-calculator/**`
-- **Expected Subdomain (check availability):** `https://percentage-calculator.pages.dev`
+- **Expected Subdomain (check availability):** `https://toolverse-percentage-calculator.pages.dev`
 
 Verify after deploying:
 - `/` loads the semantic SEO landing page

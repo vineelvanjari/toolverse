@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://json-formatter.pages.dev/sitemap.xml
+Sitemap: https://toolverse-json-formatter.pages.dev/sitemap.xml

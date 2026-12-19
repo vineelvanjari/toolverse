@@ -1,0 +1,12 @@
+﻿{
+    "generatedAt":  "2026-12-19T12:02:37.8439508Z",
+    "slug":  "age-calculator",
+    "readyForDeployment":  true,
+    "deploymentStatus":  "DEPLOYED",
+    "liveUrl":  "https://toolverse-age-calculator.pages.dev/",
+    "expectedUrl":  "https://toolverse-age-calculator.pages.dev/",
+    "cloudflareProjectName":  "toolverse-age-calculator",
+    "commit":  "d3c9b2b",
+    "adsensePublisherId":  "ca-pub-9114307047112532",
+    "adsenseNote":  "Tag and ads.txt live; AdSense account has no active product/Sites UI yet."
+}

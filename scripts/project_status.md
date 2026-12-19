@@ -2,16 +2,15 @@
 
 Updated: 2026-12-19
 
-| Website | Folder | Format | Analyze | Unit/Widget Tests | Web Hybrid Build (`build/site/`) | SEO Audit | Native Builds (Android/Windows/iOS/macOS/Linux) | Deployment URL |
+| Website | Folder | Format | Analyze | Tests | Hybrid Build | Quality Guardian | Live URL | Status |
 |---|---|---|---|---|---|---|---|---|
-| Percentage Calculator | `sites/percentage-calculator` | PASS | PASS (0 issues) | PASS (11/11) | PASS (40.28 MB incl. CanvasKit) | PASS (0 errors) | Scaffolded; not built/verified | Pending |
-| Age Calculator | `sites/age-calculator` | PASS | PASS (0 issues) | PASS (8/8) | PASS (40.33 MB incl. CanvasKit) | PASS (0 errors) | Scaffolded; not built/verified | Pending |
-| Word Counter | `sites/word-counter` | PASS | PASS (0 issues) | PASS (6/6) | PASS (40.14 MB incl. CanvasKit) | PASS (0 errors) | Scaffolded; not built/verified | Pending |
-| JSON Formatter | `sites/json-formatter` | PASS | PASS (0 issues) | PASS (7/7) | PASS (40.26 MB incl. CanvasKit) | PASS (0 errors) | Scaffolded; not built/verified | Pending |
-| QR Code Generator | `sites/qr-generator` | PASS | PASS (0 issues) | PASS (6/6) | PASS (40.33 MB incl. CanvasKit) | PASS (0 errors) | Scaffolded; not built/verified | Pending |
+| Percentage Calculator | `sites/percentage-calculator` | PASS | 0 issues | 11/11 | PASS | PASS | https://toolverse-percentage-calculator.pages.dev/ | **Live** |
+| Age Calculator | `sites/age-calculator` | PASS | 0 issues | 8/8 | PASS | PASS | https://toolverse-age-calculator.pages.dev/ | **Live** |
+| Word Counter | `sites/word-counter` | PASS | 0 issues | 6/6 | PASS | PASS | https://toolverse-word-counter.pages.dev/ | **Live** |
+| JSON Formatter | `sites/json-formatter` | PASS | 0 issues | 7/7 | PASS | PASS | https://toolverse-json-formatter.pages.dev/ | **Live** |
+| QR Code Generator | `sites/qr-generator` | PASS | 0 issues | 6/6 | PASS | PASS | https://toolverse-qr-generator.pages.dev/ | **Live** |
 
-> Notes:
-> - Total automated tests passing: **38/38** across 5 independent Flutter projects.
-> - Total HTML pages audited: **30 unique page titles**, 0 broken internal links, 5 valid XML sitemaps, 5 valid JSON-LD schemas.
-> - Android/Windows/iOS/macOS/Linux platform folders are scaffolded by Flutter; none of the native binaries have been compiled or tested yet in this release. Test iOS/macOS/Linux on matching CI runners before claiming production support on those platforms.
-> - Web release bundles include `canvaskit/` assets inside `build/site/app/`; Cloudflare Pages serves them compressed over CDN. Note that Cloudflare Pages has a **25 MiB per-file limit** (not total site limit) — verify no single file exceeds 25 MiB before uploading.
+- All 25 live probes (`/`, `/app/`, `/ads.txt`, `/robots.txt`, `/sitemap.xml` × 5 sites) returned **HTTP 200**.
+- Private GitHub repository: `https://github.com/vineelvanjari/toolverse` (branch `main`).
+- Google AdSense tag (`ca-pub-9114307047112532`), `ads.txt`, and Privacy Policy disclosure are deployed on all 5 sites. Note: AdSense account `pub-9114307047112532` currently has **no active product / no `Sites` UI** yet, so ads will not serve until AdSense for Content is enabled and each site is approved.
+- Native builds (`android/`, `ios/`, `windows/`, `macos/`, `linux/`) remain scaffolded and not yet compiled/verified.

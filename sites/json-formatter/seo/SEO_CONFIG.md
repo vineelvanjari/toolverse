@@ -1,6 +1,6 @@
-# SEO Configuration — JSON Formatter
+﻿# SEO Configuration — JSON Formatter
 
-- **Production URL (illustrative until deployed):** `https://json-formatter.pages.dev/`
+- **Production URL (illustrative until deployed):** `https://toolverse-json-formatter.pages.dev/`
 - **Primary keyword:** json formatter
 - **Secondary keywords:** json validator, json beautifier, json minifier, json pretty print, json tree viewer
 - **Long-tail ideas:** free online json formatter private local, validate json with line numbers

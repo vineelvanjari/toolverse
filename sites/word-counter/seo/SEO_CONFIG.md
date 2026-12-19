@@ -1,6 +1,6 @@
-# SEO Configuration — Word Counter
+﻿# SEO Configuration — Word Counter
 
-- **Production URL (illustrative until deployed):** `https://word-counter.pages.dev/`
+- **Production URL (illustrative until deployed):** `https://toolverse-word-counter.pages.dev/`
 - **Primary keyword:** word counter
 - **Secondary keywords:** character counter, sentence counter, reading time calculator, speaking time calculator, online case converter, remove duplicate lines
 - **Long-tail ideas:** free online word counter no sign up, unicode word and character counter, count characters without spaces

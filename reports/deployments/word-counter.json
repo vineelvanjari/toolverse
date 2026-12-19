@@ -1,0 +1,12 @@
+﻿{
+    "generatedAt":  "2026-12-19T12:02:37.8515592Z",
+    "slug":  "word-counter",
+    "readyForDeployment":  true,
+    "deploymentStatus":  "DEPLOYED",
+    "liveUrl":  "https://toolverse-word-counter.pages.dev/",
+    "expectedUrl":  "https://toolverse-word-counter.pages.dev/",
+    "cloudflareProjectName":  "toolverse-word-counter",
+    "commit":  "d3c9b2b",
+    "adsensePublisherId":  "ca-pub-9114307047112532",
+    "adsenseNote":  "Tag and ads.txt live; AdSense account has no active product/Sites UI yet."
+}

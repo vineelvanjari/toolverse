@@ -1,6 +1,6 @@
-# SEO Configuration — QR Code Generator
+﻿# SEO Configuration — QR Code Generator
 
-- **Production URL (illustrative until deployed):** `https://qr-generator.pages.dev/`
+- **Production URL (illustrative until deployed):** `https://toolverse-qr-generator.pages.dev/`
 - **Primary keyword:** qr code generator
 - **Secondary keywords:** free qr generator, wifi qr code generator, vcard qr code generator, svg qr code generator, custom color qr code
 - **Long-tail ideas:** create permanent static qr code free, local private qr code generator no upload

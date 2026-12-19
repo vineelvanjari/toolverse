@@ -209,7 +209,9 @@ export function auditSiteBuild(slugInput, { runFlutterChecks = false, writeRepor
 const isMain = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
 if (isMain) {
   const args = process.argv.slice(2);
-  const slug = args.find((a) => !a.startsWith('--'));
+  const slug = args.includes('--all')
+    ? '--all'
+    : args.find((a) => !a.startsWith('--'));
   const runFlutterChecks = args.includes('--run-flutter');
   if (!slug) {
     console.error('Usage: node quality-guardian/guardian.mjs <site-slug|--all> [--run-flutter]');

@@ -1,57 +1,72 @@
-{
-  "provider": "cloudflare-pages",
-  "productionBranch": "main",
-  "flutterVersion": "3.50.3",
-  "sites": [
-    {
-      "slug": "percentage-calculator",
-      "projectName": "percentage-calculator",
-      "rootDirectory": "sites/percentage-calculator",
-      "buildCommand": "bash scripts/build_web.sh",
-      "buildOutputDirectory": "build/site",
-      "watchPaths": ["sites/percentage-calculator/**"],
-      "expectedUrl": "https://percentage-calculator.pages.dev",
-      "status": "pending-deployment"
-    },
-    {
-      "slug": "age-calculator",
-      "projectName": "age-calculator",
-      "rootDirectory": "sites/age-calculator",
-      "buildCommand": "bash scripts/build_web.sh",
-      "buildOutputDirectory": "build/site",
-      "watchPaths": ["sites/age-calculator/**"],
-      "expectedUrl": "https://age-calculator.pages.dev",
-      "status": "pending-deployment"
-    },
-    {
-      "slug": "word-counter",
-      "projectName": "word-counter",
-      "rootDirectory": "sites/word-counter",
-      "buildCommand": "bash scripts/build_web.sh",
-      "buildOutputDirectory": "build/site",
-      "watchPaths": ["sites/word-counter/**"],
-      "expectedUrl": "https://word-counter.pages.dev",
-      "status": "pending-deployment"
-    },
-    {
-      "slug": "json-formatter",
-      "projectName": "json-formatter",
-      "rootDirectory": "sites/json-formatter",
-      "buildCommand": "bash scripts/build_web.sh",
-      "buildOutputDirectory": "build/site",
-      "watchPaths": ["sites/json-formatter/**"],
-      "expectedUrl": "https://json-formatter.pages.dev",
-      "status": "pending-deployment"
-    },
-    {
-      "slug": "qr-generator",
-      "projectName": "qr-generator",
-      "rootDirectory": "sites/qr-generator",
-      "buildCommand": "bash scripts/build_web.sh",
-      "buildOutputDirectory": "build/site",
-      "watchPaths": ["sites/qr-generator/**"],
-      "expectedUrl": "https://qr-generator.pages.dev",
-      "status": "pending-deployment"
-    }
-  ]
+﻿{
+    "provider":  "cloudflare-pages",
+    "productionBranch":  "main",
+    "flutterVersion":  "3.50.3",
+    "sites":  [
+                  {
+                      "slug":  "percentage-calculator",
+                      "projectName":  "toolverse-percentage-calculator",
+                      "rootDirectory":  "sites/percentage-calculator",
+                      "buildCommand":  "bash scripts/build_web.sh",
+                      "buildOutputDirectory":  "build/site",
+                      "watchPaths":  [
+                                         "sites/percentage-calculator/**"
+                                     ],
+                      "expectedUrl":  "https://toolverse-percentage-calculator.pages.dev",
+                      "status":  "deployed",
+                      "liveUrl":  "https://toolverse-percentage-calculator.pages.dev/"
+                  },
+                  {
+                      "slug":  "age-calculator",
+                      "projectName":  "toolverse-age-calculator",
+                      "rootDirectory":  "sites/age-calculator",
+                      "buildCommand":  "bash scripts/build_web.sh",
+                      "buildOutputDirectory":  "build/site",
+                      "watchPaths":  [
+                                         "sites/age-calculator/**"
+                                     ],
+                      "expectedUrl":  "https://toolverse-age-calculator.pages.dev",
+                      "status":  "deployed",
+                      "liveUrl":  "https://toolverse-age-calculator.pages.dev/"
+                  },
+                  {
+                      "slug":  "word-counter",
+                      "projectName":  "toolverse-word-counter",
+                      "rootDirectory":  "sites/word-counter",
+                      "buildCommand":  "bash scripts/build_web.sh",
+                      "buildOutputDirectory":  "build/site",
+                      "watchPaths":  [
+                                         "sites/word-counter/**"
+                                     ],
+                      "expectedUrl":  "https://toolverse-word-counter.pages.dev",
+                      "status":  "deployed",
+                      "liveUrl":  "https://toolverse-word-counter.pages.dev/"
+                  },
+                  {
+                      "slug":  "json-formatter",
+                      "projectName":  "toolverse-json-formatter",
+                      "rootDirectory":  "sites/json-formatter",
+                      "buildCommand":  "bash scripts/build_web.sh",
+                      "buildOutputDirectory":  "build/site",
+                      "watchPaths":  [
+                                         "sites/json-formatter/**"
+                                     ],
+                      "expectedUrl":  "https://toolverse-json-formatter.pages.dev",
+                      "status":  "deployed",
+                      "liveUrl":  "https://toolverse-json-formatter.pages.dev/"
+                  },
+                  {
+                      "slug":  "qr-generator",
+                      "projectName":  "toolverse-qr-generator",
+                      "rootDirectory":  "sites/qr-generator",
+                      "buildCommand":  "bash scripts/build_web.sh",
+                      "buildOutputDirectory":  "build/site",
+                      "watchPaths":  [
+                                         "sites/qr-generator/**"
+                                     ],
+                      "expectedUrl":  "https://toolverse-qr-generator.pages.dev",
+                      "status":  "deployed",
+                      "liveUrl":  "https://toolverse-qr-generator.pages.dev/"
+                  }
+              ]
 }

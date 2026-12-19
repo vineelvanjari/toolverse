@@ -1,4 +1,4 @@
-# Deployment — QR Code Generator
+﻿# Deployment — QR Code Generator
 
 - **Cloudflare Project Name (suggested):** `qr-generator`
 - **Root Directory:** `sites/qr-generator`
@@ -6,4 +6,4 @@
 - **Build Output Directory:** `build/site`
 - **Environment Variable:** `FLUTTER_VERSION=3.50.3`
 - **Build-Watch Paths:** `sites/qr-generator/**`
-- **Expected Subdomain (check availability):** `https://qr-generator.pages.dev`
+- **Expected Subdomain (check availability):** `https://toolverse-qr-generator.pages.dev`

@@ -1,6 +1,6 @@
-# SEO Configuration — Percentage Calculator
+﻿# SEO Configuration — Percentage Calculator
 
-- **Production URL (illustrative until deployed):** `https://percentage-calculator.pages.dev/`
+- **Production URL (illustrative until deployed):** `https://toolverse-percentage-calculator.pages.dev/`
 - **Primary keyword:** percentage calculator
 - **Secondary keywords:**
   - discount calculator

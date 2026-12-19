@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://word-counter.pages.dev/sitemap.xml
+Sitemap: https://toolverse-word-counter.pages.dev/sitemap.xml
