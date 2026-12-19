@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:05:03.017Z",
+  "generatedAt": "2026-12-19T12:18:16.607Z",
   "slug": "percentage-calculator",
   "status": "PASS",
   "deploymentAllowed": true,
@@ -31,7 +31,5 @@
     }
   ],
   "criticalFailures": [],
-  "warnings": [
-    "contact/index.html still contains REPLACE_WITH_SUPPORT_EMAIL placeholder (update before public launch)."
-  ]
+  "warnings": []
 }
